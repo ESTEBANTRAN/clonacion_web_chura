@@ -1,0 +1,562 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "COMPUTE TM" [ref=e6] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e7]: COMPUTE
+          - generic [ref=e8]: TM
+        - generic [ref=e9]:
+          - link "Capabilities" [ref=e10] [cursor=pointer]:
+            - /url: "#features"
+            - text: Capabilities
+          - link "Process" [ref=e11] [cursor=pointer]:
+            - /url: "#how-it-works"
+            - text: Process
+          - link "Infra" [ref=e12] [cursor=pointer]:
+            - /url: "#infra"
+            - text: Infra
+          - link "Integrations" [ref=e13] [cursor=pointer]:
+            - /url: "#integrations"
+            - text: Integrations
+          - link "Security" [ref=e14] [cursor=pointer]:
+            - /url: "#security"
+            - text: Security
+        - generic [ref=e15]:
+          - link "Sign in" [ref=e16] [cursor=pointer]:
+            - /url: "#"
+          - button "Deploy agent" [ref=e17]
+    - generic [ref=e18]:
+      - generic [ref=e24]:
+        - generic [ref=e26]: Autonomous AI agents for distributed computing
+        - heading "Distributed compute, agents that a u t o m a t e" [level=1] [ref=e29]:
+          - generic [ref=e30]: Distributed compute,
+          - generic [ref=e31]:
+            - text: agents that
+            - generic [ref=e32]:
+              - generic [ref=e33]: a
+              - generic [ref=e34]: u
+              - generic [ref=e35]: t
+              - generic [ref=e36]: o
+              - generic [ref=e37]: m
+              - generic [ref=e38]: a
+              - generic [ref=e39]: t
+              - generic [ref=e40]: e
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: 3500+
+          - generic [ref=e45]: autonomous agents active
+        - generic [ref=e46]:
+          - generic [ref=e47]: 99.7%
+          - generic [ref=e48]: distributed uptime
+        - generic [ref=e49]:
+          - generic [ref=e50]: <50ms
+          - generic [ref=e51]: execution latency
+    - generic [ref=e53]:
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - generic [ref=e57]: Capabilities
+          - heading "Intelligent workers." [level=2] [ref=e59]:
+            - text: Intelligent
+            - text: workers.
+        - paragraph [ref=e61]: Deploy autonomous AI agents that execute complex tasks across distributed infrastructure. No supervision required.
+      - generic [ref=e66]:
+        - text: "01"
+        - heading "Autonomous Execution" [level=3] [ref=e67]
+        - paragraph [ref=e68]: Deploy AI agents that work independently. They analyze, decide, and execute complex multi-step tasks without human intervention.
+        - generic [ref=e69]:
+          - text: 99.7%
+          - generic [ref=e70]: task completion
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e76]: Process
+          - heading "Define. Deploy. Scale." [level=2] [ref=e78]:
+            - generic [ref=e79]: Define.
+            - generic [ref=e80]: Deploy.
+            - generic [ref=e81]: Scale.
+        - img [ref=e83]
+      - generic [ref=e84]:
+        - button "01 Define your agent Describe what your agent should do. Set its capabilities, constraints, and goals in natural language or code." [ref=e85]:
+          - generic [ref=e87]: "01"
+          - heading "Define" [level=3] [ref=e90]
+          - generic [ref=e91]: your agent
+          - paragraph [ref=e92]: Describe what your agent should do. Set its capabilities, constraints, and goals in natural language or code.
+        - button "02 Assign the task Give your agent a mission. It breaks down complex tasks into steps and executes them autonomously." [ref=e94]:
+          - generic [ref=e96]: "02"
+          - heading "Assign" [level=3] [ref=e98]
+          - generic [ref=e99]: the task
+          - paragraph [ref=e100]: Give your agent a mission. It breaks down complex tasks into steps and executes them autonomously.
+        - button "03 Monitor & scale Track progress in real-time. Spin up more agents as needed. Pay only for compute used." [ref=e101]:
+          - generic [ref=e103]: "03"
+          - heading "Monitor" [level=3] [ref=e105]
+          - generic [ref=e106]: "& scale"
+          - paragraph [ref=e107]: Track progress in real-time. Spin up more agents as needed. Pay only for compute used.
+    - generic [ref=e109]:
+      - generic [ref=e110]:
+        - generic [ref=e111]: Global infrastructure
+        - generic [ref=e113]:
+          - img "Global network sphere" [ref=e115]
+          - generic [ref=e116]:
+            - heading "Global by default." [level=2] [ref=e117]:
+              - text: Global by
+              - text: default.
+            - paragraph [ref=e118]: Your agents run on distributed infrastructure across 29 regions. Sub-50ms latency to 99% of the world.
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - img
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - generic [ref=e144]: "29"
+              - generic [ref=e145]: regions
+            - paragraph [ref=e146]: Compute nodes distributed globally for maximum redundancy and minimum latency.
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - text: 99.99%
+            - generic [ref=e149]: Uptime SLA
+          - generic [ref=e150]:
+            - text: <50ms
+            - generic [ref=e151]: Global latency
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - generic [ref=e156]: operational
+          - generic [ref=e157]: North America
+          - generic [ref=e158]: 12 nodes
+        - generic [ref=e159]:
+          - generic [ref=e162]: operational
+          - generic [ref=e163]: Europe
+          - generic [ref=e164]: 8 nodes
+        - generic [ref=e165]:
+          - generic [ref=e168]: operational
+          - generic [ref=e169]: Asia Pacific
+          - generic [ref=e170]: 6 nodes
+        - generic [ref=e171]:
+          - generic [ref=e174]: operational
+          - generic [ref=e175]: South America
+          - generic [ref=e176]: 3 nodes
+    - generic [ref=e178]:
+      - generic [ref=e180]:
+        - generic [ref=e181]:
+          - generic [ref=e182]: LIVE
+          - generic [ref=e184]: 19:40:33 UTC
+        - heading "Real-time agent metrics." [level=2] [ref=e185]:
+          - text: Real-time
+          - text: agent metrics.
+      - img [ref=e187]
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - generic [ref=e193]: "0"
+          - generic [ref=e196]: Tasks completed today
+          - generic [ref=e197]: by 23,847 active agents
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - generic [ref=e200]: across all regions
+            - generic [ref=e201]: Availability
+          - generic [ref=e204]:
+            - generic [ref=e206]: "0"
+            - generic [ref=e207]: .99%
+        - generic [ref=e208]:
+          - generic [ref=e209]:
+            - generic [ref=e210]: p99 latency
+            - generic [ref=e211]: Average execution
+          - generic [ref=e214]:
+            - generic [ref=e215]: <
+            - generic [ref=e217]: "0"
+            - generic [ref=e218]: ms
+      - generic [ref=e219]:
+        - generic [ref=e220]: OpenAI GPT-4 Turbo
+        - generic [ref=e221]: Anthropic Claude 3
+        - generic [ref=e222]: Mistral Large
+        - generic [ref=e223]: Llama 3
+        - generic [ref=e224]: +12 more models
+    - generic [ref=e225]:
+      - generic [ref=e226]:
+        - generic [ref=e227]: Integrations
+        - heading "Connect everything." [level=2] [ref=e230]:
+          - text: Connect
+          - text: everything.
+        - paragraph [ref=e231]: Your agents connect to 100+ tools and services. They read, write, and act autonomously across your entire stack.
+      - img [ref=e233]
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - generic [ref=e237]: LLM
+            - img [ref=e239]
+            - generic [ref=e241]: OpenAI
+          - generic [ref=e243]:
+            - generic [ref=e244]: LLM
+            - img [ref=e246]
+            - generic [ref=e248]: Anthropic
+          - generic [ref=e250]:
+            - generic [ref=e251]: Comms
+            - img [ref=e253]
+            - generic [ref=e255]: Slack
+          - generic [ref=e257]:
+            - generic [ref=e258]: Code
+            - img [ref=e260]
+            - generic [ref=e262]: GitHub
+          - generic [ref=e264]:
+            - generic [ref=e265]: PM
+            - img [ref=e267]
+            - generic [ref=e269]: Jira
+          - generic [ref=e271]:
+            - generic [ref=e272]: Storage
+            - img [ref=e274]
+            - generic [ref=e276]: AWS S3
+          - generic [ref=e278]:
+            - generic [ref=e279]: Docs
+            - img [ref=e281]
+            - generic [ref=e283]: Google Drive
+          - generic [ref=e285]:
+            - generic [ref=e286]: CRM
+            - img [ref=e288]
+            - generic [ref=e290]: Salesforce
+          - generic [ref=e292]:
+            - generic [ref=e293]: Marketing
+            - img [ref=e295]
+            - generic [ref=e297]: HubSpot
+          - generic [ref=e299]:
+            - generic [ref=e300]: Auto
+            - img [ref=e302]
+            - generic [ref=e304]: Zapier
+          - generic [ref=e306]:
+            - generic [ref=e307]: Data
+            - img [ref=e309]
+            - generic [ref=e311]: Snowflake
+          - generic [ref=e313]:
+            - generic [ref=e314]: Payments
+            - img [ref=e316]
+            - generic [ref=e318]: Stripe
+        - generic [ref=e320]:
+          - generic [ref=e321]:
+            - generic [ref=e322]:
+              - generic [ref=e323]: 100+
+              - generic [ref=e324]: Integrations
+            - generic [ref=e325]:
+              - generic [ref=e326]: OAuth
+              - generic [ref=e327]: Auth built-in
+            - generic [ref=e328]:
+              - generic [ref=e329]: Webhooks
+              - generic [ref=e330]: Real-time sync
+          - link "View all integrations →" [ref=e331] [cursor=pointer]:
+            - /url: "#"
+            - text: View all integrations
+            - generic [ref=e332]: →
+    - generic [ref=e334]:
+      - generic [ref=e335]:
+        - generic [ref=e336]: Security
+        - heading "Autonomous, not uncontrolled." [level=2] [ref=e338]:
+          - text: Autonomous,
+          - text: not uncontrolled.
+        - paragraph [ref=e340]: Your agents are powerful but constrained. Enterprise-grade security ensures they only do what you allow.
+      - generic [ref=e341]:
+        - generic [ref=e342]:
+          - generic [ref=e343]:
+            - text: Active protection
+            - generic [ref=e344]:
+              - text: "0"
+              - generic [ref=e345]: Security incidents this year
+          - generic [ref=e346]:
+            - generic [ref=e347]: SOC 2
+            - generic [ref=e348]: ISO 27001
+            - generic [ref=e349]: HIPAA
+            - generic [ref=e350]: GDPR
+        - generic [ref=e351]:
+          - generic [ref=e353]:
+            - img [ref=e355]
+            - generic [ref=e357]:
+              - heading "Isolated execution" [level=3] [ref=e358]
+              - paragraph [ref=e359]: Each agent runs in its own secure sandbox.
+          - generic [ref=e361]:
+            - img [ref=e363]
+            - generic [ref=e366]:
+              - heading "Encrypted memory" [level=3] [ref=e367]
+              - paragraph [ref=e368]: Data encrypted at rest and in transit.
+          - generic [ref=e370]:
+            - img [ref=e372]
+            - generic [ref=e375]:
+              - heading "Full audit trails" [level=3] [ref=e376]
+              - paragraph [ref=e377]: Every action logged and inspectable.
+          - generic [ref=e379]:
+            - img [ref=e381]
+            - generic [ref=e385]:
+              - heading "Permission boundaries" [level=3] [ref=e386]
+              - paragraph [ref=e387]: Principle of least privilege by design.
+    - generic [ref=e388]:
+      - generic:
+        - img
+      - generic [ref=e389]:
+        - generic [ref=e390]:
+          - generic [ref=e391]: Developer SDK
+          - heading "Code your agents. Or let them code." [level=2] [ref=e393]:
+            - text: Code your agents.
+            - text: Or let them code.
+        - generic [ref=e394]:
+          - paragraph [ref=e395]: A powerful SDK for building, deploying, and orchestrating AI agents. Define behaviors in code or natural language.
+          - generic [ref=e396]:
+            - generic [ref=e397]:
+              - heading "TypeScript native" [level=3] [ref=e398]
+              - paragraph [ref=e399]: Full type safety for agent configs and responses.
+            - generic [ref=e400]:
+              - heading "Streaming results" [level=3] [ref=e401]
+              - paragraph [ref=e402]: Watch your agents think and act in real-time.
+            - generic [ref=e403]:
+              - heading "Multi-model support" [level=3] [ref=e404]
+              - paragraph [ref=e405]: OpenAI, Anthropic, Mistral, or bring your own.
+            - generic [ref=e406]:
+              - heading "Local debugging" [level=3] [ref=e407]
+              - paragraph [ref=e408]: Test agents locally before deploying to cloud.
+    - generic [ref=e409]:
+      - generic [ref=e410]: "\" \"\"\"\"\"\" \" \" \"\" \"\" \" \" \" \" \" \" \" \" \" \"\"\"\" \" \" \" \" \" \"\" \"\" \"\" \"\" \" \" \" \" \" \" \" \" \" \" \"\" \"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\" \"\" \" \"\" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \" \"\"\"\" \" \" \"\"\" \"\" \"\" \" \"\" \"\" \"\" \" \" \" \"\"\"\"\" \"\" \"\" \" \"\" \" \" \" \"\" \"\"\" \" \" \" \" \" \" \"\" \"\"\" \" \"\"\" \" \"\"\" \"\" \"\"\" \" \"\" \"\" \" \" \" \"\" \" \" \" \" \" \" \"\" \"\" \"\" \" \"\"\" \"\" \" \" \" \"\"\"\" \" \" \" \" \" \"\" \" \"\" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \"\" \" \" \" \" \" \" \" \" \"\" \" \" \"\"\"\" \" \" \" \"\" \"\" \" \" \" \"\" \"\"\" \" \" \" \"\" \" \" \"\"\"\" \"\" \" \" \"\" \" \"\" \" \" \" \"\"\" \" \"\"\"\" \" \"\"\" \" \" \" \" \"\" \"\"\" \"\" \" \" \" \"\" \" \" \"\"\" \"\"\" \"\"\"\" \"\" \"\"\" \" \" \" \" \"\" \"\"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \"\" \"\" \" \"\"\" \"\" \"\"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \"\"\"\" \" \" \"\"\" \" \" \"\" \" \" \" \" \"\"\"\"\" \" \" \" \" \"\" \"\" \"\"\" \" \" \"\" \"\" \"\" \" \" \" \"\" \" \" \"\" \" \" \" \"\" \"\" \" \" \" \" \"\" \" \"\" \" \" \" \" \" \" \" \"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\" \" \" \" \" \" \"\" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \"\" \"\" \" \" \" \" \" \" \"\"\" \" \"\" \" \"\" \"\" \" \" \" \" \"\"\" \" \"\"\"\" \" \"\" \" \"\" \"\" \"\"\"\" \" \" \"\" \" \" \" \"\" \" \"\" \" \" \"\" \" \"\" \" \"\"\" \" \" \"\" \" \" \" \"\" \"\" \"\" \" \"\"\" \"\"\"\" \" \" \" \"\" \"\"\" \" \" \" \"\"\" \"\"\"\" \" \" \"\"\" \" \"\" \"\"\" \" \" \" \" \" \" \" \"\" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\" \" \" \"\" \" \" \"\"\" \"\" \" \"\" \" \" \" \" \" \"\" \" \"\" \" \" \" \" \"\"\"\"\" \"\" \" \"\" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \"\"\" \"\"\" \"\" \"\" \"\" \"\"\"\" \" \" \" \"\" \" \"\" \" \" \"\" \" \" \" \"\" \"\" \"\" \" \" \" \" \"\"\"\" \" \" \"\" \"\" \"\" \" \" \"\"\"\"\" \" \" \" \" \"\" \"\" \" \"\"\"\" \" \" \" \" \" \" \"\" \" \" \" \"\" \" \" \" \"\"\" \" \" \" \"\" \" \" \"\" \"\" \" \"\"\"\" \" \"\"\" \"\" \" \" \" \"\" \" \" \" \" \"\"\" \" \" \" \" \" \"\" \" \"\" \"\" \"\" \" \" \" \" \"\"\" \" \" \" \"\" \" \" \" \" \" \" \"\"\" \" \" \" \"\" \" \"\" \" \"\"\" \" \" \" \" \" \"\" \"\"\" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \"\"\" \" \"\" \"\"\" \" \"\" \"\"\" \" \"\"\" \" \" \"\" \"\"\" \" \" \" \"\" \" \" \" \"\" \"\" \"\" \"\" \" \" \" \" \" \" \" \" \" \"\"\" \" \" \" \" \" \" \" \" \"\"\" \"\" \" \"\"\" \"\"\" \" \" \" \" \"\" \"\"\"\" \"\"\" \" \" \"\"\" \"\" \"\"\"\" \"\" \" \" \" \" \" \"\" \" \"\" \"\" \" \"\" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\" \" \"\"\" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \"\"\" \"\" \"\"\" \" \"\" \" \" \" \" \" \" \" \" \"\" \"\" \" \"\"\" \" \" \"\" \"\"\" \" \" \"\" \"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \"\" \" \"\"\" \" \" \" \"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\"\" \" \"\" \" \" \" \" \" \" \"\"\"\" \" \"\" \" \" \" \"\" \" \" \"\" \" \" \" \"\"\" \" \" \" \" \" \" \"\" \" \" \"\"\" \" \" \" \" \"\"\" \" \"\" \" \" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \"\" \" \" \"\" \"\"\" \" \"\" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \"\" \" \" \"\"\" \"\" \"\" \" \" \" \"\" \" \" \" \" \" \"\" \"\" \"\"\" \"\" \" \"\" \"\"\" \" \"\" \" \" \" \"\" \"\" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \"\" \"\" \" \" \" \"\" \"\" \"\" \" \"\" \"\" \"\"\" \" \" \" \"\" \" \" \" \" \" \"\"\" \" \" \" \"\" \" \"\" \" \" \"\" \"\"\"\" \" \"\" \" \" \" \" \" \" \" \" \" \"\"\" \" \" \" \" \" \" \"\" \" \" \" \"\" \" \" \" \" \"\"\" \" \"\" \"\" \" \"\" \" \" \" \" \" \" \"\" \"\"\"\" \" \" \" \" \"\" \" \" \"\" \" \" \" \" \" \" \"\" \" \" \"\"\" \" \"\" \"\" \"\"\" \" \" \" \" \"\" \" \" \" \" \"\"\" \" \" \"\" \" \" \"\"\" \"\"\" \" \"\" \"\" \" \" \"\"\" \"\" \" \" \" \" \"\" \" \"\" \" \"\" \"\"\" \" \" \" \" \" \" \"\" \" \" \" \"\"\" \"\"\" \"\" \" \" \" \" \"\" \" \" \" \"\" \" \"\"\" \" \"\" \" \" \" \" \" \"\"\"\" \"\" \"\" \" \" \"\" \"\" \" \" \" \" \" \" \" \" \"\" \"\"\" \" \" \" \" \" \" \" \"\"\" \"\"\"\"\" \" \"\" \" \"\"\" \" \" \"\" \" \" \"\"\" \" \" \"\" \" \" \" \" \"\" \"\"\"\" \" \" \"\"\"\" \" \"\" \" \" \" \"\" \" \"\" \" \" \"\"\" \" \" \" \"\" \"\" \" \" \" \" \"\" \" \"\"\" \" \" \" \"\" \" \"\" \"\"\" \" \" \" \"\" \"\" \"\" \" \" \" \" \"\" \"\" \" \" \" \" \"\"\" \" \"\"\" \" \"\" \" \" \"\" \" \" \" \" \" \"\" \" \" \"\" \" \" \" \"\" \"\" \" \"\" \" \"\"\"\"\" \" \" \" \"\" \" \"\" \" \" \" \"\" \"\" \" \" \" \""
+      - generic [ref=e411]:
+        - generic [ref=e413]:
+          - generic [ref=e414]: Testimonials
+          - heading "Trusted by teams worldwide." [level=2] [ref=e416]
+        - generic [ref=e417]:
+          - generic [ref=e418]:
+            - generic [ref=e419]: “
+            - generic [ref=e420]:
+              - blockquote [ref=e421]: Our agents handle 80% of our customer support tickets autonomously. The ROI was immediate.
+              - generic [ref=e422]:
+                - generic [ref=e424]: S
+                - generic [ref=e425]:
+                  - paragraph [ref=e426]: Sarah Chen
+                  - paragraph [ref=e427]: CTO, Meridian Labs
+          - generic [ref=e428]:
+            - generic [ref=e429]:
+              - generic [ref=e430]: 80%
+              - text: Ticket resolution
+            - generic [ref=e431]:
+              - button [ref=e432]
+              - button [ref=e434]
+              - button [ref=e435]
+              - button [ref=e436]
+            - generic [ref=e437]:
+              - generic [ref=e438]: Featured companies
+              - generic [ref=e439]:
+                - button "Meridian Labs" [ref=e440]
+                - button "Flux Systems" [ref=e441]
+                - button "Beacon AI" [ref=e442]
+                - button "Prism Analytics" [ref=e443]
+    - generic [ref=e445]:
+      - generic [ref=e446]:
+        - generic [ref=e447]:
+          - generic [ref=e448]: Pricing
+          - heading "Pay for results." [level=2] [ref=e450]:
+            - text: Pay for
+            - text: results.
+        - generic [ref=e451]:
+          - generic:
+            - img "Organic whale"
+      - generic [ref=e453]:
+        - generic [ref=e455]:
+          - generic [ref=e456]:
+            - text: "01"
+            - heading "Explorer" [level=3] [ref=e457]
+            - paragraph [ref=e458]: For tinkering and small automations
+          - generic [ref=e460]:
+            - generic [ref=e461]: $0
+            - generic [ref=e462]: /month
+          - list [ref=e463]:
+            - listitem [ref=e464]:
+              - img [ref=e465]
+              - generic [ref=e467]: 3 concurrent agents
+            - listitem [ref=e468]:
+              - img [ref=e469]
+              - generic [ref=e471]: 1,000 tasks/month
+            - listitem [ref=e472]:
+              - img [ref=e473]
+              - generic [ref=e475]: Community support
+            - listitem [ref=e476]:
+              - img [ref=e477]
+              - generic [ref=e479]: Basic logging
+            - listitem [ref=e480]:
+              - img [ref=e481]
+              - generic [ref=e483]: Public integrations
+          - button "Start free" [ref=e484]:
+            - text: Start free
+            - img [ref=e485]
+        - generic [ref=e487]:
+          - generic [ref=e489]:
+            - img [ref=e490]
+            - text: Most Popular
+          - generic [ref=e492]:
+            - generic [ref=e493]:
+              - text: "02"
+              - heading "Builder" [level=3] [ref=e494]
+              - paragraph [ref=e495]: For teams shipping with agents
+            - generic [ref=e496]:
+              - generic [ref=e497]:
+                - generic [ref=e498]: $65
+                - generic [ref=e499]: /month
+              - paragraph [ref=e500]: billed annually
+            - list [ref=e501]:
+              - listitem [ref=e502]:
+                - img [ref=e503]
+                - generic [ref=e505]: 25 concurrent agents
+              - listitem [ref=e506]:
+                - img [ref=e507]
+                - generic [ref=e509]: 50,000 tasks/month
+              - listitem [ref=e510]:
+                - img [ref=e511]
+                - generic [ref=e513]: Priority support
+              - listitem [ref=e514]:
+                - img [ref=e515]
+                - generic [ref=e517]: Full audit trails
+              - listitem [ref=e518]:
+                - img [ref=e519]
+                - generic [ref=e521]: Private integrations
+              - listitem [ref=e522]:
+                - img [ref=e523]
+                - generic [ref=e525]: Team workspaces
+              - listitem [ref=e526]:
+                - img [ref=e527]
+                - generic [ref=e529]: Custom agent roles
+            - button "Start trial" [ref=e530]:
+              - text: Start trial
+              - img [ref=e531]
+        - generic [ref=e534]:
+          - generic [ref=e535]:
+            - text: "03"
+            - heading "Scale" [level=3] [ref=e536]
+            - paragraph [ref=e537]: For agent-first organizations
+          - generic [ref=e538]: Custom
+          - list [ref=e539]:
+            - listitem [ref=e540]:
+              - img [ref=e541]
+              - generic [ref=e543]: Unlimited agents
+            - listitem [ref=e544]:
+              - img [ref=e545]
+              - generic [ref=e547]: Unlimited tasks
+            - listitem [ref=e548]:
+              - img [ref=e549]
+              - generic [ref=e551]: 24/7 dedicated support
+            - listitem [ref=e552]:
+              - img [ref=e553]
+              - generic [ref=e555]: On-premise deployment
+            - listitem [ref=e556]:
+              - img [ref=e557]
+              - generic [ref=e559]: SLA guarantee
+            - listitem [ref=e560]:
+              - img [ref=e561]
+              - generic [ref=e563]: Custom LLM routing
+            - listitem [ref=e564]:
+              - img [ref=e565]
+              - generic [ref=e567]: Advanced security
+            - listitem [ref=e568]:
+              - img [ref=e569]
+              - generic [ref=e571]: Dedicated compute
+          - button "Contact sales" [ref=e572]:
+            - text: Contact sales
+            - img [ref=e573]
+      - generic [ref=e575]:
+        - generic [ref=e576]:
+          - generic [ref=e577]:
+            - img [ref=e578]
+            - text: Encrypted execution
+          - generic [ref=e580]:
+            - img [ref=e581]
+            - text: Full audit logs
+          - generic [ref=e583]:
+            - img [ref=e584]
+            - text: Multi-model routing
+        - link "Compare all features" [ref=e586] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=e592]:
+      - heading "Ready to delegate to AI agents?" [level=2] [ref=e593]:
+        - text: Ready to delegate
+        - text: to AI agents?
+      - paragraph [ref=e594]: Join teams automating complex workflows with COMPUTE agents. Deploy your first agent in minutes.
+      - generic [ref=e595]:
+        - button "Deploy your first agent" [ref=e596]:
+          - text: Deploy your first agent
+          - img
+        - button "Book a demo" [ref=e597]
+      - paragraph [ref=e598]: 1,000 free tasks with COMPUTE
+    - generic [ref=e601]:
+      - img "Bioluminescent landscape" [ref=e603]
+      - generic [ref=e606]:
+        - generic [ref=e608]:
+          - generic [ref=e609]:
+            - link "COMPUTE TM" [ref=e610] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e611]: COMPUTE
+              - generic [ref=e612]: TM
+            - paragraph [ref=e613]: Autonomous AI agents for distributed computing. Delegate complex tasks to intelligent workers.
+            - generic [ref=e614]:
+              - link "Twitter" [ref=e615] [cursor=pointer]:
+                - /url: "#"
+                - text: Twitter
+                - img [ref=e616]
+              - link "GitHub" [ref=e619] [cursor=pointer]:
+                - /url: "#"
+                - text: GitHub
+                - img [ref=e620]
+              - link "LinkedIn" [ref=e623] [cursor=pointer]:
+                - /url: "#"
+                - text: LinkedIn
+                - img [ref=e624]
+          - generic [ref=e627]:
+            - heading "Product" [level=3] [ref=e628]
+            - list [ref=e629]:
+              - listitem [ref=e630]:
+                - link "Agent capabilities" [ref=e631] [cursor=pointer]:
+                  - /url: "#features"
+              - listitem [ref=e632]:
+                - link "How it works" [ref=e633] [cursor=pointer]:
+                  - /url: "#how-it-works"
+              - listitem [ref=e634]:
+                - link "Pricing" [ref=e635] [cursor=pointer]:
+                  - /url: "#pricing"
+              - listitem [ref=e636]:
+                - link "Integrations" [ref=e637] [cursor=pointer]:
+                  - /url: "#integrations"
+          - generic [ref=e638]:
+            - heading "Developers" [level=3] [ref=e639]
+            - list [ref=e640]:
+              - listitem [ref=e641]:
+                - link "Documentation" [ref=e642] [cursor=pointer]:
+                  - /url: "#developers"
+              - listitem [ref=e643]:
+                - link "Agent SDK" [ref=e644] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e645]:
+                - link "API Reference" [ref=e646] [cursor=pointer]:
+                  - /url: "#developers"
+              - listitem [ref=e647]:
+                - link "Status" [ref=e648] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e649]:
+            - heading "Company" [level=3] [ref=e650]
+            - list [ref=e651]:
+              - listitem [ref=e652]:
+                - link "About" [ref=e653] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e654]:
+                - link "Blog" [ref=e655] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e656]:
+                - link "Careers Hiring" [ref=e657] [cursor=pointer]:
+                  - /url: "#"
+                  - text: Careers
+                  - generic [ref=e658]: Hiring
+              - listitem [ref=e659]:
+                - link "Contact" [ref=e660] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e661]:
+            - heading "Legal" [level=3] [ref=e662]
+            - list [ref=e663]:
+              - listitem [ref=e664]:
+                - link "Privacy" [ref=e665] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e666]:
+                - link "Terms" [ref=e667] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e668]:
+                - link "Security" [ref=e669] [cursor=pointer]:
+                  - /url: "#security"
+        - generic [ref=e670]:
+          - paragraph [ref=e671]: © 2025 COMPUTE. All rights reserved.
+          - generic [ref=e673]: All agents operational
+  - alert [ref=e675]
