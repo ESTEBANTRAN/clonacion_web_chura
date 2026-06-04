@@ -1,5 +1,6 @@
 export function renderGad(params) {
   const activeSection = params.sec || 'mision';
+  const getAsset = (p) => window.getAssetPath ? window.getAssetPath(p) : p;
 
   return {
     title: 'El GAD — GAD Parroquial Rural de Chura',
@@ -59,7 +60,7 @@ export function renderGad(params) {
               
               <div class="autoridad-details">
                 <div class="autoridad-img-wrapper">
-                  <img src="media/presi_chura.png" alt="Holanda Bravo, Presidenta del GAD Chura" class="autoridad-img">
+                  <img src="${getAsset('media/presi_chura.png')}" alt="Holanda Bravo, Presidenta del GAD Chura" class="autoridad-img">
                 </div>
                 <div>
                   <h3 style="color: var(--color-primary); margin-bottom: 2px;">Holanda Bravo</h3>

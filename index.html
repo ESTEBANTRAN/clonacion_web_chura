@@ -18,7 +18,7 @@
     <meta property="og:image" content="./media/logo.jpg">
     
     <!-- Favicon -->
-    <link rel="icon" type="image/jpg" href="./media/logo.jpg">
+    <link rel="icon" type="image/jpg" href="./media/logo.jpg" data-asset="media/logo.jpg">
     
     <!-- Preconnect to Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,6 +36,31 @@
     <!-- Custom Style Modules -->
     <link rel="stylesheet" href="./src/styles/variables.css">
     <link rel="stylesheet" href="./src/styles/main.css">
+
+    <!-- Script de compatibilidad de recursos (Vite build vs GitHub Pages raw source) -->
+    <script>
+      (function() {
+        // Define global helper immediately
+        window.getAssetPath = function(path) {
+          const isRaw = !!document.querySelector('script[src*="src/main.js"]');
+          return isRaw ? 'public/' + path : path;
+        };
+
+        // Update elements dynamically once loaded
+        document.addEventListener('DOMContentLoaded', () => {
+          const isRaw = !!document.querySelector('script[src*="src/main.js"]');
+          document.querySelectorAll('[data-asset]').forEach(el => {
+            const assetPath = el.getAttribute('data-asset');
+            const resolvedPath = isRaw ? 'public/' + assetPath : assetPath;
+            if (el.tagName === 'IMG' || el.tagName === 'VIDEO' || el.tagName === 'SOURCE') {
+              el.src = resolvedPath;
+            } else if (el.tagName === 'LINK') {
+              el.href = resolvedPath;
+            }
+          });
+        });
+      })();
+    </script>
 </head>
 <body>
     <!-- Skip Link for Accessibility -->
@@ -81,7 +106,7 @@
                 <!-- Logo -->
                 <div class="navbar-brand">
                     <a href="#/" aria-label="Volver al inicio">
-                        <img src="./media/logo.jpg" alt="Escudo GAD Chura" class="brand-logo">
+                        <img src="./media/logo.jpg" alt="Escudo GAD Chura" class="brand-logo" data-asset="media/logo.jpg">
                         <div class="brand-text">
                             <span class="brand-title">G.A.D. CHURA</span>
                             <span class="brand-subtitle">Administración 2023 - 2027</span>
@@ -174,7 +199,7 @@
             <div class="footer-grid">
                 <!-- Col 1: About -->
                 <div class="footer-col brand-col">
-                    <img src="./media/logo.jpg" alt="Escudo GAD Chura" class="footer-logo">
+                    <img src="./media/logo.jpg" alt="Escudo GAD Chura" class="footer-logo" data-asset="media/logo.jpg">
                     <h3>G.A.D. CHURA</h3>
                     <p>Trabajando activamente por el bienestar y el desarrollo sostenible de nuestra parroquia rural. Administración 2023 - 2027.</p>
                 </div>

@@ -1,4 +1,6 @@
 export function renderHome(params) {
+  const getAsset = (p) => window.getAssetPath ? window.getAssetPath(p) : p;
+
   return {
     title: 'GAD Parroquial Rural de Chura — Inicio',
     html: `
@@ -6,7 +8,7 @@ export function renderHome(params) {
       <section class="hero-banner">
         <div class="hero-video-wrapper">
           <video autoplay loop muted playsinline class="hero-video">
-            <source src="video/bg-chura.mp4" type="video/mp4">
+            <source src="${getAsset('video/bg-chura.mp4')}" type="video/mp4">
             Tu navegador no soporta el formato de video.
           </video>
         </div>
@@ -68,7 +70,7 @@ export function renderHome(params) {
           <div class="news-grid">
             <!-- Destacada -->
             <div class="news-featured">
-              <img src="media/banner_images/chu-8_kXewyJR.jpg" alt="Rendición de Cuentas 2025" class="news-featured-img">
+              <img src="${getAsset('media/banner_images/chu-8_kXewyJR.jpg')}" alt="Rendición de Cuentas 2025" class="news-featured-img">
               <div class="news-featured-body">
                 <div class="news-meta">
                   <span class="badge badge-accent">GAD Chura</span>
@@ -82,7 +84,7 @@ export function renderHome(params) {
             <!-- Lista -->
             <div class="news-list">
               <div class="news-item-horizontal">
-                <img src="media/banner_images/chu-8.jpg" alt="" class="news-thumb">
+                <img src="${getAsset('media/banner_images/chu-8.jpg')}" alt="" class="news-thumb">
                 <div class="news-item-content">
                   <div class="news-meta"><span><i class="bi bi-calendar"></i> 1 de Mayo, 2026</span></div>
                   <h4>Feliz día del trabajador</h4>
@@ -90,7 +92,7 @@ export function renderHome(params) {
                 </div>
               </div>
               <div class="news-item-horizontal">
-                <img src="media/banner_images/chu-6.jpg" alt="" class="news-thumb">
+                <img src="${getAsset('media/banner_images/chu-6.jpg')}" alt="" class="news-thumb">
                 <div class="news-item-content">
                   <div class="news-meta"><span><i class="bi bi-calendar"></i> 10 de Abril, 2026</span></div>
                   <h4>Mejoramiento de las vías en vía Morube Calvario</h4>
@@ -98,7 +100,7 @@ export function renderHome(params) {
                 </div>
               </div>
               <div class="news-item-horizontal">
-                <img src="media/banner_images/chura-11.jpg" alt="" class="news-thumb">
+                <img src="${getAsset('media/banner_images/chura-11.jpg')}" alt="" class="news-thumb">
                 <div class="news-item-content">
                   <div class="news-meta"><span><i class="bi bi-calendar"></i> 5 de Enero, 2026</span></div>
                   <h4>Punto digital gratuito recibe 5 computadoras</h4>
@@ -106,7 +108,7 @@ export function renderHome(params) {
                 </div>
               </div>
               <div class="news-item-horizontal">
-                <img src="media/banner_images/chura-8.jpg" alt="" class="news-thumb">
+                <img src="${getAsset('media/banner_images/chura-8.jpg')}" alt="" class="news-thumb">
                 <div class="news-item-content">
                   <div class="news-meta"><span><i class="bi bi-calendar"></i> 24 de Diciembre, 2025</span></div>
                   <h4>Entrega a la comunidad de Zapotalito 50 pacas de cemento</h4>
